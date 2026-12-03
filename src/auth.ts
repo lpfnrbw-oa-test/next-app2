@@ -4,7 +4,6 @@ import KeycloakProvider from "next-auth/providers/keycloak";
 function requiredEnv(name: string): string {
   const value = process.env[name]?.trim();
 
-    throw new Error(`Missing required environment variable: ${name}`);
   }
   return value;
 
