@@ -6,9 +6,7 @@ function requiredEnv(name: string): string {
 
     throw new Error(`Missing required environment variable: ${name}`);
   }
-
   return value;
-}
 
 export const authConfig: NextAuthConfig = {
   trustHost: process.env.AUTH_TRUST_HOST === "true",
